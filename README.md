@@ -1,7 +1,7 @@
 # 👨‍💻 Lucas Gomes
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Data+Engineering+Student;CRM+%26+Marketing+Technology;Python+%7C+SQL+%7C+Databricks;Always+Learning" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Data+Engineering+%7C+AI;Compliance+%26+Operational+Risk;Python+%7C+SQL+%7C+Cloud;Automation+%7C+Always+Learning" alt="Typing SVG"/>
 </div>
 
 <br>
@@ -16,11 +16,11 @@
 
 🎓 **Control and Automation Engineering Student**
 
-💼 **CRM & Marketing Technology Intern @ Santander**
+💼 **Compliance & Operational Risk Intern @ Itaú Unibanco**
 
-📊 Passionate about **Data Engineering, Automation and Customer Data Platforms**
+📊 Passionate about **Data Engineering, AI and Process Automation**
 
-🚀 Building data solutions, automations and customer journeys using modern technologies.
+🚀 Building data pipelines, analytics and automated workflows to support business decisions.
 
 </div>
 
@@ -36,10 +36,15 @@ Data Engineering:
   - ETL Pipelines
   - Data Modeling
 
-Marketing Technology:
-  - Adobe Journey Optimizer
-  - Customer Journeys
-  - Campaign Automation
+Risk & Analytics:
+  - Operational Risk Monitoring
+  - SQL and Python Analysis
+  - KPIs and Internal Controls
+
+Artificial Intelligence:
+  - Azure AI Foundry
+  - OpenAI Models
+  - AI Agents
 
 Automation:
   - Python Automation
@@ -57,7 +62,13 @@ Currently Learning:
 
 # 💼 Professional Experience
 
-## 🏦 Santander
+## 🏦 Itaú Unibanco — Compliance & Operational Risk Intern
+
+- Support operational risk and control monitoring using Excel, SQL and Python.
+- Develop analyses and indicators to identify deviations and support business decisions.
+- Contribute to process mapping, reporting and automation initiatives.
+
+## 🏦 Santander — Previous Experience
 
 - Development of customer journeys using Adobe Journey Optimizer
 - CRM campaign implementation and validation
@@ -74,6 +85,11 @@ Currently Learning:
 - Technical data management using TOTVS Datasul
 - Process optimization
 - Engineering support
+
+**Scania Group**
+
+- Technical apprenticeship in mechatronics and industrial automation.
+- Practical projects with C++, Arduino and PLCs.
 
 ---
 
@@ -99,9 +115,9 @@ Currently Learning:
 
 ### Cloud
 
-<img src="https://skillicons.dev/icons?i=aws"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure"/>
 
-### Automation
+### AI & Automation
 
 <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=microsoftpowerautomate&logoColor=white"/>
 
@@ -132,33 +148,27 @@ Currently Learning:
 
 # 🚀 Featured Projects
 
-### 📊 Engineering Dashboard
+### 🔥 [Databricks + Power Automate](https://github.com/lucasggasp/pipeline-databricks-teams)
 
-Power BI dashboard for engineering KPIs and performance monitoring.
+Data extraction and processing with Spark SQL and PySpark, followed by webhook-triggered notifications in Teams and email.
 
----
+### ☁️ [AWS E-commerce Data Pipeline](https://github.com/lucasggasp/aws-ecommerce-data-pipeline)
 
-### 🤖 Python Automation
+End-to-end ETL pipeline for synthetic e-commerce orders: S3, AWS Glue, Data Catalog, Parquet and Athena SQL.
 
-Automation scripts to optimize business and engineering processes.
+### 📊 [Jupyter + Google BigQuery](https://github.com/lucasggasp/ETL-JUPYTER-GOOGLECLOUD)
 
----
+Python and pandas ETL with CSV ingestion, data transformation and analytical queries in BigQuery.
 
-### 📈 Customer Journey
+### 🤖 [Azure AI Agent](https://github.com/lucasggasp/azure-agent-ai)
 
-Development of customer journeys using Adobe Journey Optimizer.
+AI agent configured in Azure AI Foundry with OpenAI models, structured instructions and response testing.
 
----
+### 📈 Engineering Dashboard & Automation
 
-### 🗄️ SQL Analysis
+Power BI dashboards for engineering KPIs, Python automation and Adobe Journey Optimizer workflows.
 
-Business-oriented SQL queries and data analysis.
-
----
-
-### ⚙️ Data Engineering *(Coming Soon)*
-
-ETL pipelines using Python + Databricks + PostgreSQL.
+[Explore my complete portfolio](https://lucas-gomes-portifolio-flame.vercel.app/#projetos)
 
 ---
 
@@ -167,7 +177,7 @@ ETL pipelines using Python + Databricks + PostgreSQL.
 - 🏅 Databricks Fundamentals
 - 🏅 Python
 - 🏅 SQL
-- 🚧 AWS Cloud *(In Progress)*
+- ☁️ AWS Cloud Practitioner Essentials *(training completed)*
 
 ---
 
@@ -194,6 +204,8 @@ ETL pipelines using Python + Databricks + PostgreSQL.
 # 🌐 Connect With Me
 
 <div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF7900?style=for-the-badge&logo=vercel&logoColor=white)](https://lucas-gomes-portifolio-flame.vercel.app/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-gomes-331907252/)
 
