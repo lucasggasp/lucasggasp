@@ -1,6 +1,10 @@
 <h1 align="center">Lucas Gomes</h1>
+
+<a href="https://github.com/lucasggasp/aws-ecommerce-data-pipeline">
+  <img width="100%" src="./aws-pipeline.gif" alt="Data Engineering &amp; AI Automation | AWS — Pipeline de e-commerce com Amazon S3, AWS Glue, Data Catalog e Athena">
+</a>
+
 <p align="center">
-  <strong>Data Engineering &amp; AI Automation | AWS</strong><br>
   Desenvolvo pipelines na AWS e automatizo processos para transformar dados em decisões.
 </p>
 
