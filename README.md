@@ -1,126 +1,231 @@
-<h1 align="center">Lucas Gomes</h1>
+👨‍💻 Lucas Gomes
 
-<a href="https://github.com/lucasggasp/aws-ecommerce-data-pipeline">
-  <img width="100%" src="./aws-pipeline.gif" alt="Data Engineering &amp; AI Automation | AWS — Pipeline de e-commerce com Amazon S3, AWS Glue, Data Catalog e Athena">
-</a>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Data+Engineering+%7C+AI;Compliance+%26+Operational+Risk;Python+%7C+SQL+%7C+Cloud;Automation+%7C+Always+Learning" alt="Typing SVG"/>
+</div>
 
-<p align="center">
-  Desenvolvo pipelines na AWS e automatizo processos para transformar dados em decisões.
-</p>
+<br>
 
-<p align="center">
-  <a href="https://github.com/lucasggasp/aws-ecommerce-data-pipeline"><strong>Ver pipeline na AWS ↗</strong></a> ·
-  <a href="https://lucas-gomes-portifolio-flame.vercel.app/">Portfólio</a> ·
-  <a href="https://www.linkedin.com/in/lucas-gomes-331907252/">LinkedIn</a>
-</p>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=header&text=&fontSize=0" width="100%"/>
+</div>
 
-## Sobre mim
+🎯 About Me
 
-Sou estudante de **Engenharia de Controle e Automação** e estagiário de **Compliance e Risco Operacional no Itaú Unibanco**.  
-Uso Python, SQL e Excel para monitorar riscos e controles internos e identificar desvios.  
-Nos meus projetos, combino engenharia de dados na AWS, automação de processos e agentes de IA.
+<div align="center">
 
-## ☁️ AWS em destaque
+🎓 Control and Automation Engineering Student
 
-![Amazon S3](https://img.shields.io/badge/Storage-Amazon_S3-2E7337?style=for-the-badge)
-![AWS Glue](https://img.shields.io/badge/ETL-AWS_Glue-6635B8?style=for-the-badge)
-![Amazon Athena](https://img.shields.io/badge/SQL-Amazon_Athena-6635B8?style=for-the-badge)
-![AWS Step Functions](https://img.shields.io/badge/Orquestra%C3%A7%C3%A3o-AWS_Step_Functions-B42360?style=for-the-badge)
+💼 Compliance & Operational Risk Intern @ Itaú Unibanco
 
-No [**AWS E-commerce Data Pipeline**](https://github.com/lucasggasp/aws-ecommerce-data-pipeline), construí um fluxo ETL de ponta a ponta com dados sintéticos de pedidos de e-commerce.
+📊 Passionate about Data Engineering, AI and Process Automation
 
-| Etapa | Como implementei |
-| --- | --- |
-| Armazenamento | Armazenei os dados dos pedidos no **Amazon S3**. |
-| Transformação | Usei **AWS Glue** para processar os dados e gerar arquivos **Parquet**. |
-| Catalogação | Registrei os metadados no **AWS Glue Data Catalog**. |
-| Análise | Consultei os dados com **SQL** no **Amazon Athena**. |
+🚀 Building data pipelines, analytics and automated workflows to support business decisions.
 
-## Projetos em destaque
+</div>
 
-| Projeto | Descrição | Stack |
-| --- | --- | --- |
-| [**AWS E-commerce Data Pipeline**](https://github.com/lucasggasp/aws-ecommerce-data-pipeline) | Prepara pedidos sintéticos de e-commerce para consultas analíticas em SQL. | S3, Glue, Data Catalog, Parquet, Athena |
-| [Databricks + Power Automate](https://github.com/lucasggasp/pipeline-databricks-teams) | Extrai e processa dados e aciona notificações no Teams e por e-mail via webhook. | Databricks, Spark SQL, PySpark, Power Automate |
-| [Jupyter + Google BigQuery](https://github.com/lucasggasp/ETL-JUPYTER-GOOGLECLOUD) | Lê arquivos CSV, transforma os dados e executa consultas analíticas no BigQuery. | Jupyter, Python, pandas, BigQuery |
-| [Azure AI Agent](https://github.com/lucasggasp/azure-agent-ai) | Agente de IA configurado com instruções estruturadas e testes de resposta. | Azure AI Foundry, modelos da OpenAI |
-| Engineering Dashboard & Automation | Reúne dashboards de KPIs de engenharia, automações em Python e workflows no Adobe Journey Optimizer. | Power BI, Python, Adobe Journey Optimizer |
+🚀 Current Focus
 
-[Ver todos os projetos no portfólio ↗](https://lucas-gomes-portifolio-flame.vercel.app/#projetos)
+Data Engineering:
+  - Python
+  - SQL
+  - Databricks
+  - ETL Pipelines
+  - Data Modeling
 
-## Stack por categoria
+Risk & Analytics:
+  - Operational Risk Monitoring
+  - SQL and Python Analysis
+  - KPIs and Internal Controls
 
-| Categoria | Tecnologias e práticas |
-| --- | --- |
-| **AWS** | Amazon S3, AWS Glue, Glue Data Catalog, Amazon Athena, AWS Step Functions |
-| Linguagens e runtime | Python, SQL, C++, Node.js |
-| Engenharia de dados | ETL, modelagem de dados, Parquet, pandas, Databricks, Apache Spark, PySpark, Spark SQL |
-| Bancos de dados e outras nuvens | PostgreSQL, MongoDB, Google Cloud, BigQuery, Azure |
-| Analytics e risco | Power BI, Excel, Jupyter, KPIs, monitoramento de risco operacional e controles internos |
-| IA e automação | Azure AI Foundry, modelos da OpenAI, agentes de IA, Python, Power Automate, webhooks, Teams |
-| CRM e gestão de dados técnicos | Adobe Journey Optimizer, TOTVS Datasul |
-| Automação industrial | Arduino, controladores lógicos programáveis (CLPs) |
-| Desenvolvimento | Git, GitHub, VS Code |
+Artificial Intelligence:
+  - Azure AI Foundry
+  - OpenAI Models
+  - AI Agents
 
-**Em estudo** · AWS Cloud, Python avançado, SQL para engenharia de dados, modelagem de dados, Databricks, Apache Spark, Power Automate, desenvolvimento backend e System Design.
+Automation:
+  - Python Automation
+  - Power Automate
+  - Process Optimization
 
-## Experiência profissional
+Currently Learning:
+  - AWS Cloud
+  - Apache Spark
+  - Advanced Python
+  - System Design
 
-### Itaú Unibanco · Estágio em Compliance e Risco Operacional
+💼 Professional Experience
 
-- Apoio o monitoramento de riscos operacionais e controles internos com Excel, SQL e Python.
-- Desenvolvo análises e indicadores para identificar desvios e apoiar decisões de negócio.
-- Contribuo para o mapeamento de processos, a elaboração de relatórios e a automação de rotinas.
+🏦 Itaú Unibanco — Compliance & Operational Risk Intern
 
-### Santander · CRM e automação
+Support operational risk and control monitoring using Excel, SQL and Python.
 
-- Desenvolvi jornadas de clientes no Adobe Journey Optimizer. Também implementei e validei campanhas de CRM.
-- Automatizei processos operacionais e colaborei com equipes de diferentes áreas em análises de dados para apoiar decisões de negócio.
+Develop analyses and indicators to identify deviations and support business decisions.
 
-### Metalfrio Solutions · Engenharia e dados
+Contribute to process mapping, reporting and automation initiatives.
 
-- Desenvolvi dashboards no Power BI e automatizei rotinas com Python.
-- Apoiei a equipe de engenharia na gestão de dados técnicos no TOTVS Datasul e na melhoria de processos.
+🏦 Santander — Previous Experience
 
-### Scania Group · Aprendizagem técnica
+Development of customer journeys using Adobe Journey Optimizer
 
-- Durante a aprendizagem em mecatrônica e automação industrial, desenvolvi projetos práticos com C++, Arduino e CLPs.
+CRM campaign implementation and validation
 
-## Formação
+Automation of operational processes
 
-**Engenharia de Controle e Automação** · Graduação em andamento  
-Instituição · [COMPLETAR]
+Data analysis to support business decisions
 
-| Tipo | Formação complementar |
-| --- | --- |
-| Treinamento concluído | **AWS Cloud Practitioner Essentials** |
-| Certificados | Databricks Fundamentals, Python e SQL |
+Collaboration with cross-functional teams
 
-## Contato
+Previous Experience
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/lucas-gomes-331907252/)
-[![E-mail](https://img.shields.io/badge/E--mail-B83227?style=flat-square&logo=gmail&logoColor=white)](mailto:lumicl44453@gmail.com)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-232F3E?style=flat-square&logo=vercel&logoColor=white)](https://lucas-gomes-portifolio-flame.vercel.app/)
-[![Instagram](https://img.shields.io/badge/Instagram-B42360?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/lucasggasp)
+Metalfrio Solutions
 
-[lumicl44453@gmail.com](mailto:lumicl44453@gmail.com)
+Power BI dashboard development
 
-## 📊 GitHub Stats
+Python automation
 
-<p align="center">
-  <img width="54%" alt="Estatísticas de Lucas no GitHub" src="https://github-readme-stats.vercel.app/api?username=lucasggasp&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true">
-  <img width="41%" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasggasp&layout=compact&theme=tokyonight&hide_border=true">
-</p>
+Technical data management using TOTVS Datasul
 
-<details>
-<summary>Ver sequência de contribuições e gráfico de atividade</summary>
+Process optimization
 
-<p align="center">
-  <img width="65%" alt="Sequência de contribuições" src="https://github-readme-streak-stats.herokuapp.com/?user=lucasggasp&theme=tokyonight&hide_border=true">
-  <img width="100%" alt="Atividade no GitHub" src="https://github-readme-activity-graph.vercel.app/graph?username=lucasggasp&theme=tokyo-night&hide_border=true&area=true">
-</p>
-</details>
+Engineering support
 
-<p align="center">
-  <img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=lucasggasp&style=for-the-badge&color=0891b2&labelColor=1c1917">
-</p>
+Scania Group
+
+Technical apprenticeship in mechatronics and industrial automation.
+
+Practical projects with C++, Arduino and PLCs.
+
+🛠️ Tech Stack
+
+<div align="center">
+
+Languages
+
+<img src="https://skillicons.dev/icons?i=python,nodejs"/>
+
+Databases
+
+<img src="https://skillicons.dev/icons?i=postgresql,mongodb"/>
+
+Data Engineering
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,pandas"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge&logo=databricks&logoColor=white"/>
+
+Cloud
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure"/>
+
+AI & Automation
+
+<img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=microsoftpowerautomate&logoColor=white"/>
+
+Marketing Technology
+
+<img src="https://img.shields.io/badge/Adobe%20Journey%20Optimizer-FF0000?style=for-the-badge&logo=adobe&logoColor=white"/>
+
+Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+</div>
+
+📚 Currently Learning
+
+🐍 Advanced Python
+
+🗄️ SQL for Data Engineering
+
+🔥 Databricks
+
+☁️ AWS Cloud
+
+⚡ Apache Spark
+
+📊 Data Modeling
+
+🔄 Power Automate
+
+🚀 Backend Development
+
+🚀 Featured Projects
+
+🔥 Databricks + Power Automate
+
+Data extraction and processing with Spark SQL and PySpark, followed by webhook-triggered notifications in Teams and email.
+
+☁️ AWS E-commerce Data Pipeline
+
+End-to-end ETL pipeline for synthetic e-commerce orders: S3, AWS Glue, Data Catalog, Parquet and Athena SQL.
+
+📊 Jupyter + Google BigQuery
+
+Python and pandas ETL with CSV ingestion, data transformation and analytical queries in BigQuery.
+
+🤖 Azure AI Agent
+
+AI agent configured in Azure AI Foundry with OpenAI models, structured instructions and response testing.
+
+📈 Engineering Dashboard & Automation
+
+Power BI dashboards for engineering KPIs, Python automation and Adobe Journey Optimizer workflows.
+
+Explore my complete portfolio
+
+📜 Certifications
+
+🏅 Databricks Fundamentals
+
+🏅 Python
+
+🏅 SQL
+
+☁️ AWS Cloud Practitioner Essentials (training completed)
+
+📊 GitHub Analytics
+
+<div align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api?username=lucasggasp&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+</div>
+
+<div align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasggasp&layout=compact&theme=tokyonight&hide_border=true"/>
+</div>
+
+<div align="center">
+  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=lucasggasp&theme=tokyonight&hide_border=true"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucasggasp&theme=tokyo-night&hide_border=true&area=true" width="70%"/>
+</div>
+
+🌐 Connect With Me
+
+<div align="center">
+
+
+
+
+
+
+
+
+
+</div>
+
+<div align="center">
+
+💭 "Transforming data into solutions through automation and technology."
+
+<img src="https://komarev.com/ghpvc/?username=lucasggasp&style=for-the-badge&color=0891b2&labelColor=1c1917"/>
+
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=&fontSize=0" width="100%"/>
+</div>
