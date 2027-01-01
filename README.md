@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👨‍💻 Lucas Gomes
+# 👨🏽‍💻 Lucas Gomes
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Data+Engineering+%7C+AI;Compliance+%26+Operational+Risk;Python+%7C+SQL+%7C+Cloud;Automation+%7C+Always+Learning" alt="Typing SVG"/>
 
